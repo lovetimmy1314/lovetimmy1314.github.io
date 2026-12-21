@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <title>EyeLovingCat: dark mode for any website</title>
+        <meta name="description" content="A Chrome and Edge extension that gives any website a dark or warm, dimmed look. 30-day free trial, then $4.99 once." />
+        <link rel="icon" href="images/icon.svg" />
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body>
+        <header class="band top">
+            <a class="brand" href="./"><img src="images/icon.svg" alt="" />EyeLovingCat</a>
+            <a href="#features">Features</a>
+            <a href="#pricing">Pricing</a>
+            <a href="#faq">FAQ</a>
+            <a href="zh/" lang="zh-CN">中文</a>
+        </header>
+
+        <main>
+            <section class="band hero">
+                <div class="intro">
+                    <h1>Dark mode for any website</h1>
+                    <div>
+                        <p>EyeLovingCat recalculates the colors of the page you are reading, so white pages stop glaring at night. Text stays clear and photos stay as they are.</p>
+                        <div class="actions">
+                            <a class="button" href="downloads/eyelovingcat-chrome.zip" download>Download for Chrome</a>
+                            <a class="button plain" href="downloads/eyelovingcat-edge.zip" download>Download for Edge</a>
+                        </div>
+                        <p class="small">Free for 30 days. No account needed.</p>
+                        <details class="install">
+                            <summary>How to install the download</summary>
+                            <ol>
+                                <li>Unzip the file into a folder you will keep.</li>
+                                <li>Open <code>chrome://extensions</code> or <code>edge://extensions</code> and turn on Developer mode.</li>
+                                <li>Click Load unpacked and choose the folder.</li>
+                            </ol>
+                            <p>EyeLovingCat is not in the Chrome or Edge store yet. Once it is, the buttons above will lead there.</p>
+                        </details>
+                    </div>
+                </div>
+                <div class="compare">
+                    <svg class="cat" viewBox="18 18 92 92" aria-hidden="true">
+                        <path d="M26 24 L50 40 Q64 36 78 40 L102 24 Q107 21 107 28 L107 70 Q107 107 64 107 Q21 107 21 70 L21 28 Q21 21 26 24 Z" fill="#f6b84a" />
+                        <ellipse cx="44" cy="68" rx="13" ry="14" fill="#1f2547" />
+                        <ellipse cx="84" cy="68" rx="13" ry="14" fill="#1f2547" />
+                        <path class="moon" d="M46.500 59 A9.500 9.500 0 1 0 53 72.500 A8 8 0 0 1 46.500 59 Z M86.500 59 A9.500 9.500 0 1 0 93 72.500 A8 8 0 0 1 86.500 59 Z" fill="#fff3c9" />
+                        <path d="M59 86 L69 86 L64 92 Z" fill="#1f2547" />
+                    </svg>
+                    <div class="window">
+                        <img src="images/en-original.webp" alt="A web page in its original white design" />
+                        <img class="after" data-mode="dark" src="images/en-dark.webp" alt="The same page in dark mode" />
+                        <img class="after" data-mode="filtered" src="images/en-filtered.webp" alt="The same page in filtered mode, warmer and dimmer" hidden />
+                        <div class="handle"></div>
+                        <input type="range" min="0" max="100" value="46" aria-label="Compare the original page with EyeLovingCat" />
+                    </div>
+                    <div class="switch">
+                        <div>
+                            <button type="button" data-mode="dark" aria-pressed="true">Dark</button>
+                            <button type="button" data-mode="filtered" aria-pressed="false">Filtered</button>
+                        </div>
+                        <span>Drag across the page to compare. These are real captures of a demo page.</span>
+                    </div>
+                </div>
+            </section>
+
+            <section class="band features" id="features">
+                <div class="row">
+                    <div class="text">
+                        <h2>Set it up in one click</h2>
+                        <p>Open the toolbar popup, pick a mode and drag a slider. The page changes as you drag, and your choice applies to the current site only.</p>
+                        <ul>
+                            <li><strong>Dark</strong> gives the page a clear dark theme.</li>
+                            <li><strong>Filtered</strong> keeps the original colors and makes them warmer and dimmer.</li>
+                            <li><strong>Normal</strong> leaves the page untouched.</li>
+                            <li>Five sliders: brightness, contrast, saturation, warmth and dim.</li>
+                        </ul>
+                    </div>
+                    <img class="popup" src="images/en-popup.webp" alt="The EyeLovingCat popup with three modes and five sliders" loading="lazy" />
+                </div>
+                <div class="row">
+                    <img src="images/en-settings.webp" alt="The settings page with a 7 PM to 7 AM schedule and a list of sites" loading="lazy" />
+                    <div class="text">
+                        <h2>On at night, off by day</h2>
+                        <p>Choose your hours or match your system’s dark mode. Sites can also have their own mode and slider values.</p>
+                        <ul>
+                            <li>Alt+Shift+D switches the current site. Alt+Shift+E turns the extension on or off.</li>
+                            <li>Export your settings to a file and import them on another computer.</li>
+                            <li>Pages print in their original colors.</li>
+                            <li>The interface is in English and Chinese.</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <section class="band pricing" id="pricing">
+                <div class="offer">
+                    <div>
+                        <h2>Try it for 30 days, then pay once</h2>
+                        <p class="price">$4.99</p>
+                        <p>US dollars, one-time payment. No subscription.</p>
+                    </div>
+                    <div>
+                        <ul>
+                            <li>All features, during the trial and after</li>
+                            <li>One license activates up to 3 browsers</li>
+                            <li>All future 1.x updates included</li>
+                            <li>14-day refund, no reason needed</li>
+                        </ul>
+                        <div class="actions"><a class="button" href="https://checkout.dodopayments.com/buy/pdt_0NuY7GDQ4U9R8Zd1XN3Kq?quantity=1">Buy a license</a></div>
+                        <p class="small">Taxes, if any, are shown at checkout. Payments are handled by Dodo Payments, our reseller and Merchant of Record. See the <a href="terms.html#en">terms</a> and <a href="refund.html#en">refund policy</a>.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="band">
+                <h2>How to buy</h2>
+                <ol class="steps">
+                    <li><h3>Install and try</h3><p>Install the extension in Chrome or Edge. The 30-day trial starts by itself, with no card and no sign-up.</p></li>
+                    <li><h3>Pay once</h3><p>Check out with Dodo Payments. Your license key arrives by email right after payment.</p></li>
+                    <li><h3>Paste the key</h3><p>Open EyeLovingCat settings, paste the key and click Activate. That browser is unlocked for good.</p></li>
+                </ol>
+            </section>
+
+            <section class="band faq" id="faq">
+                <h2>Questions</h2>
+                <details><summary>What happens when the trial ends?</summary><p>Dark and Filtered modes stop working and pages go back to their original look. Your settings are kept, and everything works again once you activate a license.</p></details>
+                <details><summary>Does it collect my browsing data?</summary><p>No. Pages are processed on your computer and we never receive them. The extension contacts Dodo Payments only when you activate a license. The <a href="privacy.html#en">privacy policy</a> lists every network request.</p></details>
+                <details><summary>Which browsers does it support?</summary><p>Chrome and Edge, version 120 or later, on a computer.</p></details>
+                <details><summary>Can I use one license on several computers?</summary><p>Yes, on up to 3 browsers. Write to us if you replace a computer and need an activation back.</p></details>
+                <details><summary>Where does it not work?</summary><p>Browsers do not let extensions run on their own pages or in extension stores. Some pages drawn as a single picture may not darken fully.</p></details>
+                <details><summary>Is it a medical product?</summary><p>No. It changes how pages look. It does not diagnose, treat or prevent any eye condition.</p></details>
+            </section>
+        </main>
+
+        <footer class="band">
+            <a href="terms.html#en">Terms</a>
+            <a href="refund.html#en">Refunds</a>
+            <a href="privacy.html#en">Privacy</a>
+            <a href="mailto:ltm2018love@gmail.com">Contact: ltm2018love@gmail.com</a>
+            <p>EyeLovingCat is made by an independent developer. © 2026 Timmy</p>
+        </footer>
+        <script src="site.js"></script>
+    </body>
+</html>

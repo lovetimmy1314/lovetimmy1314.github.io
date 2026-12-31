@@ -51,12 +51,6 @@ p { margin: 0; }
 .button.plain { background: none; color: var(--ink); border-color: var(--line); }
 .button.plain:hover { border-color: var(--gold); }
 
-.install { border: 0; margin-top: 4px; }
-.install summary { padding: 8px 0; font-size: 16px; color: var(--gold); }
-.install ol { margin: 4px 0 12px; padding-left: 1.3em; color: var(--soft); }
-.install p { padding-bottom: 8px; font-size: 16px; }
-code { padding: 2px 6px; border-radius: 6px; background: var(--deep); font-size: 0.9em; overflow-wrap: anywhere; }
-
 /* 前后对比 */
 .compare { --x: 46; position: relative; margin-top: 36px; }
 .cat { position: absolute; right: 7%; bottom: calc(100% - 52px); width: clamp(200px, 22vw, 270px); }
